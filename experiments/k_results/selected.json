@@ -1,0 +1,5 @@
+{
+  "appearance": 8,
+  "region": 8,
+  "metric": "selection four-class mIoU averaged over three multi-image seeds"
+}

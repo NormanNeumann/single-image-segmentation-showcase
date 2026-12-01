@@ -1,0 +1,21 @@
+# Local notes
+[Ii]nterview
+[Ii]nterview.*
+[Ii]nterview[-_]*
+
+# Local environment and credentials
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+.venv/
+.ipynb_checkpoints/
+*.pem
+*.key
+
+# Generated outputs and local datasets
+/output/
+/data/ade_pilot/
+/experiments/multi_image_results/examples.jpg
+/experiments/k_results/comparison.jpg
